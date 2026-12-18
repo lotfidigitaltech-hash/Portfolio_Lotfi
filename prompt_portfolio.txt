@@ -1,0 +1,132 @@
+# PROMPT — Création d'un portfolio professionnel personnel
+
+Agis comme un expert senior en UI/UX Design, développement Front-End et Personal Branding.
+
+Je souhaite concevoir un portfolio professionnel moderne, élégant et responsive, en HTML5, CSS3 et JavaScript natif, destiné à être partagé sur LinkedIn.
+
+## 1. Identité professionnelle
+
+Nom : Lotfi
+
+Positionnement professionnel :
+
+**Développeur Web & Mobile | Intelligence Artificielle | Santé publique | Planification sanitaire | Gestion de projets | Transformation numérique | Éducation numérique**
+
+Je possède un profil hybride qui associe les connaissances du secteur de la santé, les compétences en management et la conception de solutions numériques.
+
+Je souhaite valoriser cette complémentarité et ne pas être présenté uniquement comme un développeur informatique.
+
+## 2. Domaines d'expertise
+
+### A. Santé publique et management
+- Connaissance du système de santé.
+- Planification sanitaire.
+- Organisation et coordination des services de santé.
+- Gestion de projets.
+- Leadership.
+- Coordination des équipes.
+- Planification et suivi des activités.
+- Transformation numérique dans le secteur de la santé.
+
+### B. Informatique et gestion des données
+- Connaissances générales en informatique.
+- Maîtrise des outils bureautiques.
+- Gestion et organisation des données.
+- Collecte, structuration et traitement des données.
+- Analyse et exploitation des données.
+- Gestion de l'information.
+
+### C. Développement et technologies numériques
+- Développement Web : HTML, CSS, JavaScript, PHP.
+- Développement Mobile : React Native, Expo.
+- Bases de données : MySQL.
+- Applications Web progressives (PWA).
+- Intelligence artificielle et modèles LLM.
+- Vibe Coding et développement assisté par IA.
+- OpenCode et assistants de programmation.
+
+### D. Éducation et innovation numérique
+- Conception d'applications éducatives.
+- Transformation de supports pédagogiques en applications interactives.
+- Gamification et jeux éducatifs.
+- Simulations pédagogiques.
+- Sensibilisation à la santé.
+- Conception d'outils numériques destinés aux enfants, adolescents, parents et professionnels.
+
+## 3. Projets à présenter
+
+Créer des fiches de projets élégantes pour :
+
+1. TSA Smart Assistant : outil numérique interactif autour des troubles spécifiques des apprentissages.
+2. Éducation à la santé bucco-dentaire : application éducative ludique destinée aux enfants.
+3. Transfert éducatif interactif : transformation de brochures PDF en applications et jeux pédagogiques.
+4. INFO-DROGUES : plateforme de sensibilisation destinée aux adolescents, parents et éducateurs.
+5. Gestion de cabinet d'expertise : application de gestion des dossiers, documents, rendez-vous et finances.
+6. Développement assisté par IA : expérimentation de modèles IA et workflows de développement.
+
+Ne pas inventer de résultats, de statistiques ou de fonctionnalités non réalisées. Distinguer clairement les projets opérationnels, prototypes et concepts.
+
+## 4. Design et expérience utilisateur
+
+Créer une interface :
+- Moderne et professionnelle.
+- Style Premium / Tech / Digital.
+- Design sombre élégant avec accents cyan et violet.
+- Responsive Desktop, tablette et mobile.
+- Animations fluides et discrètes.
+- Navigation simple.
+- Cartes interactives.
+- Typographie professionnelle.
+- Bonne accessibilité et optimisation SEO.
+
+## 5. Architecture du portfolio
+
+Créer les sections suivantes :
+
+1. Accueil : identité et présentation professionnelle.
+2. À propos : profil hybride santé, management et numérique.
+3. Domaines d'expertise : santé, management, informatique et développement.
+4. Compétences : présentation visuelle organisée par catégories.
+5. Projets : portfolio de réalisations et prototypes.
+6. Méthodologie : comprendre, concevoir, développer, tester et améliorer.
+7. Engagement : bénévolat, collaboration et projets à impact social.
+8. Contact : LinkedIn, GitHub et adresse e-mail.
+
+## 6. Contraintes techniques
+
+- HTML5, CSS3 et JavaScript natif.
+- Aucun framework obligatoire.
+- Pas de Bootstrap.
+- Pas de dépendance payante.
+- Code propre, commenté et organisé.
+- Compatible Windows 11 et XAMPP.
+- Possibilité d'hébergement gratuit sur GitHub Pages.
+- Prévoir une version française et une version anglaise.
+- Prévoir un emplacement pour la photo professionnelle.
+- Prévoir un bouton de téléchargement du CV PDF.
+
+## 7. Objectif du portfolio
+
+Le portfolio doit permettre de présenter un profil professionnel polyvalent à :
+
+- Des recruteurs et partenaires.
+- Des associations et ONG.
+- Des organisations internationales.
+- Des initiatives EdTech.
+- Des projets de santé numérique.
+- Des communautés de développeurs et d'intelligence artificielle.
+- Des organisations recherchant des bénévoles dans le domaine de l'éducation et de l'innovation.
+
+## 8. Résultat attendu
+
+Produire un portfolio complet, fonctionnel et professionnel.
+
+Ne pas se limiter à une maquette visuelle.
+
+Générer tous les fichiers nécessaires, tester la navigation, les interactions, l'affichage mobile et la cohérence du contenu.
+
+Le résultat doit refléter un profil hybride combinant :
+
+**Santé publique + Planification sanitaire + Management + Informatique + Gestion des données + Développement numérique + Intelligence artificielle.**
+
+La présentation doit être crédible, professionnelle et attractive, sans exagérer le niveau de maîtrise des compétences.
