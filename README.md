@@ -34,3 +34,5 @@ Le portfolio peut être installé comme une application :
 
 ### Installation / publication
 Pour tester sur le PC, lance le site via `http://localhost` (par exemple avec Live Server). Pour le rendre installable sur un téléphone, publie-le sur un hébergement HTTPS, par exemple GitHub Pages. L'ouverture directe du fichier `index.html` avec `file://` ne permet pas l'installation PWA.
+
+- Le CV PDF fourni est disponible via le bouton « Télécharger mon CV » et mis en cache pour consultation hors connexion après installation/chargement.

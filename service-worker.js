@@ -1,10 +1,11 @@
-const CACHE_NAME = 'lotfi-portfolio-v1';
+const CACHE_NAME = 'lotfi-portfolio-v2';
 const APP_SHELL = [
   './',
   './index.html',
   './styles.css',
   './script.js',
   './manifest.webmanifest',
+  './documents/CV_Lotfi.pdf',
   './icons/icon-192.png',
   './icons/icon-512.png',
   './icons/icon-512-maskable.png'
