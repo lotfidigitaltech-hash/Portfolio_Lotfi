@@ -1,4 +1,4 @@
-const CACHE_NAME = 'lotfi-portfolio-v2';
+const CACHE_NAME = 'lotfi-portfolio-v5';
 const APP_SHELL = [
   './',
   './index.html',

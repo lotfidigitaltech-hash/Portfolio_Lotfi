@@ -38,7 +38,7 @@
     overflow-y:auto;
   }
   .nav.open{transform:translateX(0);visibility:visible}
-  .nav-link{padding:17px 5px;border-bottom:1px solid var(--line);font-size:14px}
+  .nav-link{padding:17px;border:1px solid var(--line);font-size:14px}
   .nav-contact{border:0;padding:17px 5px}
   .drawer-overlay{
     display:block;
@@ -74,3 +74,88 @@
 .btn-quiet .download-icon{display:inline-grid;place-items:center;width:20px;height:20px;margin-right:7px;border:1px solid var(--teal);border-radius:50%;color:var(--teal-dark);font-size:14px;line-height:1}
 .btn-quiet:hover .download-icon{background:var(--teal);color:#06232b}
 @media(max-width:650px){.hero-actions{align-items:stretch;flex-wrap:wrap}.hero-actions .btn{display:flex;justify-content:center;align-items:center}}
+
+
+/* Drawer créatif — identité Santé × Digital */
+.drawer-heading,.drawer-footer{display:none}
+@media(max-width:650px){
+  .topbar{justify-content:space-between;gap:8px}
+  .menu-toggle{order:0;display:flex;flex:0 0 38px;margin:0;position:relative;z-index:130}
+  .theme-toggle{order:1;margin:0;width:35px;height:35px}
+  .install-button{order:2;margin-left:auto;padding:9px 10px}
+  .brand{order:3;margin-left:8px}
+  .nav{
+    position:fixed;top:70px;bottom:0;left:0;right:auto;
+    width:min(86vw,360px);height:calc(100dvh - 70px);
+    padding:29px 25px 25px;
+    background:radial-gradient(ellipse at 8% 0%,rgba(27,190,163,.19),transparent 42%),linear-gradient(155deg,#102d38 0%,#081b25 58%,#06151e 100%);
+    color:#effaf6;border:0;border-right:1px solid rgba(103,211,190,.24);
+    box-shadow:24px 0 65px rgba(0,0,0,.32);
+    display:flex;flex-direction:column;align-items:stretch;gap:0;
+    transform:translateX(-105%);opacity:1;visibility:hidden;
+    transition:transform .42s cubic-bezier(.2,.8,.2,1),visibility .42s;
+    z-index:120;overflow-y:auto;overscroll-behavior:contain;
+  }
+  .nav.open{transform:translateX(0);visibility:visible}
+  .drawer-heading{display:block;padding:2px 0 27px;border-bottom:1px solid rgba(179,225,215,.16)}
+  .drawer-kicker{font:500 9px 'DM Mono',monospace;letter-spacing:.22em;color:#65d9c1}
+  .drawer-heading p{font:700 30px/1.08 Manrope,sans-serif;letter-spacing:-.055em;margin:19px 0 13px;color:#f3fbf8}
+  .drawer-heading p em{font-style:normal;color:#65d9c1}
+  .drawer-subtitle{font:500 8px 'DM Mono',monospace;letter-spacing:.12em;color:#9db8b6}
+  .drawer-subtitle b{color:#5ed6bd;padding:0 3px}
+  .drawer-links{padding-top:12px}
+  .nav .nav-link{
+    position:relative;display:grid;grid-template-columns:31px 1fr 20px;align-items:center;
+    gap:9px;padding:17px 3px;border:0;border-bottom:1px solid rgba(179,225,215,.12);
+    color:#c1d2ce;font:600 15px Manrope,sans-serif;transition:color .22s,transform .22s;
+  }
+  .nav .nav-link:before{content:"";position:absolute;left:-25px;top:10px;bottom:10px;width:3px;border-radius:0 4px 4px 0;background:#5de0c2;transform:scaleY(0);transition:transform .22s}
+  .drawer-number{font:500 9px 'DM Mono',monospace;color:#6d9692;letter-spacing:.08em}
+  .drawer-link-label{letter-spacing:-.02em}
+  .drawer-arrow{font-size:15px;color:#5ed6bd;opacity:0;transition:opacity .22s}
+  .nav .nav-link:hover,.nav .nav-link.active{color:#fff}
+  .nav .nav-link:hover:before,.nav .nav-link.active:before{transform:scaleY(1)}
+  .nav .nav-link.active .drawer-number{color:#5ed6bd}
+  .nav .nav-link:hover .drawer-arrow,.nav .nav-link.active .drawer-arrow{opacity:1}
+  .nav .nav-contact{border:0;padding:17px 3px;color:#c1d2ce}
+  .drawer-footer{display:block;margin-top:auto;padding-top:26px}
+  .drawer-availability{display:flex;align-items:center;gap:9px;font:500 8px 'DM Mono',monospace;letter-spacing:.1em;color:#70d9c5}
+  .drawer-availability i{width:7px;height:7px;border-radius:50%;background:#5de0b9;box-shadow:0 0 0 5px rgba(93,224,185,.12)}
+  .drawer-footer p{font:500 11px Manrope,sans-serif;color:#9db8b6;margin:15px 0 0}
+  .drawer-footer p b{color:#effaf6;font-weight:700}
+  .drawer-overlay{display:block;position:fixed;inset:70px 0 0;z-index:110;border:0;padding:0;background:rgba(2,12,18,.58);backdrop-filter:blur(3px);opacity:0;visibility:hidden;transition:opacity .32s,visibility .32s}
+  .drawer-overlay.open{opacity:1;visibility:visible}
+  /* Animations en opacité uniquement : évite le flou de texte sur GPU/mobile */
+  .nav.open .drawer-heading{animation:drawerFade .35s .06s both}
+  .nav.open .drawer-links .nav-link{animation:drawerFade .32s both}
+  .nav.open .drawer-links .nav-link:nth-child(1){animation-delay:.08s}
+  .nav.open .drawer-links .nav-link:nth-child(2){animation-delay:.13s}
+  .nav.open .drawer-links .nav-link:nth-child(3){animation-delay:.18s}
+  .nav.open .drawer-links .nav-link:nth-child(4){animation-delay:.23s}
+  .nav.open .drawer-links .nav-link:nth-child(5){animation-delay:.28s}
+  .nav.open .drawer-footer{animation:drawerFade .32s .32s both}
+}
+@keyframes drawerFade{from{opacity:.25}to{opacity:1}}
+@media(prefers-reduced-motion:reduce){.nav.open .drawer-heading,.nav.open .nav-link,.nav.open .drawer-footer{animation:none}}
+
+/* V7 — correction du flou du drawer sur mobile (ordre des calques + rendu texte) */
+@media (max-width:650px){
+  .topbar{z-index:120;backdrop-filter:none;-webkit-backdrop-filter:none;background:var(--paper)}
+  .nav{
+    position:fixed;top:70px;bottom:0;left:calc(-1 * min(82vw, 340px));right:auto;
+    width:min(82vw, 340px);height:auto;max-height:calc(100dvh - 70px);
+    padding:26px 23px;background:#0b202b;color:#f3fbf8;
+    border:0;border-right:1px solid rgba(179,225,215,.16);
+    box-shadow:18px 0 45px rgba(0,0,0,.24);
+    display:flex;flex-direction:column;align-items:stretch;gap:0;
+    transform:none!important;opacity:1;visibility:hidden;
+    transition:left .32s cubic-bezier(.22,.75,.25,1),visibility .32s;
+    z-index:130;overflow-y:auto;overflow-x:hidden;
+    -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
+  }
+  .nav.open{left:0;transform:none!important;visibility:visible}
+  .drawer-overlay{z-index:110;backdrop-filter:none;-webkit-backdrop-filter:none}
+  .nav .nav-link{transform:none!important;filter:none!important;text-shadow:none!important;animation:none!important;opacity:1!important;transition:color .18s ease!important}
+  .nav .nav-link:before{transition:none!important}
+  .nav .drawer-heading,.nav .drawer-footer{animation:none!important;opacity:1!important;filter:none!important;transform:none!important}
+}
